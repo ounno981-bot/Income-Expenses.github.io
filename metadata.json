@@ -1,0 +1,6 @@
+{
+  "name": "រក្សា — គ្រប់គ្រងចំណូលចំណាយប្រចាំថ្ងៃ",
+  "description": "កម្មវិធីកត់ត្រា និងវិភាគចំណូលចំណាយប្រចាំថ្ងៃជាប្រាក់ដុល្លារ និងប្រាក់រៀល ដោយប្រើ React, Express និង MongoDB។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
